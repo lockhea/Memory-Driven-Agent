@@ -49,4 +49,4 @@
 
 ---
 
-         
+我发的一个博客，可能说的更详细一点点：[AI（Agent）记忆革命：让AI真正记住你的想法-CSDN博客](https://blog.csdn.net/eatkeyborad/article/details/158544739?spm=1001.2014.3001.5502)
